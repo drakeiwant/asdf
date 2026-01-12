@@ -1,0 +1,13 @@
+윈도우에서 바로 실행하는 방법
+
+1) Node.js LTS 설치 (없으면)
+   - https://nodejs.org
+
+2) 아래 중 하나 실행
+   A) 개발서버로 실행 (추천): START_WINDOWS_DEV.bat
+      - 실행 후 브라우저에서 http://localhost:3000 자동 열림
+
+   B) 빌드 후 파일로 열기: START_WINDOWS_BUILD_AND_OPEN_DIST.bat
+      - dist/index.html이 생성되고, 해당 파일은 더블클릭으로도 열 수 있음
+
+※ Vercel 배포용 설정도 추가해두었습니다: vercel.json
